@@ -1,0 +1,89 @@
+# 3ds Max Files
+*.max~
+*.bak
+*.tmp
+*.old
+*~
+autoback/
+autoback_*/
+preview/
+
+# 3ds Max Cache Files
+*.mi
+*.mi2
+*.prt
+*.prt2
+*.vrmesh
+*.vrmeshc
+
+# Mental Ray
+*.mi
+mentalimages/
+
+# V-Ray
+vraylog.txt
+*.vrimg
+*.vrmap
+*.vrayphx
+
+# Phoenix FD
+*.aur
+*.prt2
+
+# RealFlow
+*.bin
+*.sd
+*.rfs
+
+# Render Output
+renders/
+render_output/
+*.exr
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tga
+*.avi
+*.mov
+*.mp4
+
+# Asset Tracking
+AssetTracking.xml
+
+# Network Render
+net.log
+jobName/
+slave.log
+
+# Temp Files
+Temp/
+temp/
+tmp/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE and Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+
+# Documentation builds
+docs/_build/
+docs/_static/
+docs/_templates/
